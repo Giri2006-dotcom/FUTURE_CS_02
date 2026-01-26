@@ -1,0 +1,24 @@
+Fax Message Example - Notes
+
+Header Analysis:
+- From: attack@attacker.example.com (spoofed domain)
+- Return-Path: attack@attacker.example.com
+- Subject: Monday, March 7 2022 (generic, no personalization)
+- SPF/DKIM/DMARC: Fail (no authentication records found)
+- To: Undisclosed recipients (bulk phishing attempt)
+
+Body Analysis:
+- Message lure: "You have a new fax! Click the attachment to view."
+- Suspicious link: https://attacker.example.com/
+- Attachment: Fake PDF (18.5MB)
+- Brand misuse: Pretends to be MetroFax Team
+- Urgency tactic: Pushes user to act quickly
+
+Risk Classification:
+- Risk Level: Phishing
+- Reason: Spoofed sender + malicious link + fake attachment + urgency tactic
+
+Prevention:
+- Verify sender domain before opening attachments
+- Avoid clicking unknown links
+- Employee awareness training to spot generic subjects and fake branding
