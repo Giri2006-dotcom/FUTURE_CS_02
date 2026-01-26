@@ -1,0 +1,25 @@
+Voice Message Example - Notes
+
+Header Analysis:
+- From: noreply@target.example.com (spoofed sender)
+- Return-Path: noreply@target.example.com
+- Subject: Voice Message-Access for Clients.Pass-Key-Exception (suspicious phrasing)
+- SPF: Fail (sender IP 192.0.2.1 not authorized)
+- DKIM: None or invalid signature
+- DMARC: Fail (domain policy rejects message)
+
+Body Analysis:
+- Message lure: "Download attached file to listen to your voice message."
+- Suspicious attachment: Malicious file disguised as voicemail
+- Caller-ID spoofing: Fake phone number (801) 477-6753
+- Brand misuse: Pretends to be Vossloh-schwabe Voice Message Service
+- Generic greeting: "Attention: john.doe@target.example.com"
+
+Risk Classification:
+- Risk Level: Phishing
+- Reason: SPF/DKIM/DMARC failures + spoofed sender + malicious attachment lure
+
+Prevention:
+- Verify sender domain and authentication results
+- Do not download unknown attachments
+- Employee awareness training to spot spoofed Caller-ID and fake voicemail lures
